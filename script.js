@@ -238,3 +238,14 @@ var BINGOGIA_DATES = [
     });
   });
 })();
+
+// Mark Bingogia meetings that already took place (after 16:20 on the day)
+(function () {
+  if (typeof BINGOGIA_DATES === 'undefined') return;
+  var now = new Date();
+  var past = BINGOGIA_DATES.map(function (x) { var p = x.date.split('-'); return new Date(+p[0], +p[1] - 1, +p[2], 16, 20) < now; });
+  var steps = document.querySelectorAll('#course-mi .meetings.steps > .meeting');
+  steps.forEach(function (li, i) { if (past[i]) li.classList.add('done'); });
+  var cards = document.querySelectorAll('#course-mi .date-grid > .date-card');
+  cards.forEach(function (c, i) { if (past[i]) c.classList.add('done'); });
+})();
