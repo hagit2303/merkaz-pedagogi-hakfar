@@ -425,3 +425,15 @@ h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-wei
 .sc-what{margin:0;color:#3d4a40}
 .sc-ins{margin:.3rem 0 0;background:#F4F9EF;border-radius:10px;padding:.45rem .6rem;font-size:.92rem;color:#2E5A34}
 .sc-more{text-align:center;color:#56685A;margin-top:1.6rem}
+
+/* יצירת קשר */
+#contact .ways{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1rem;margin-top:1rem;max-width:none}
+.way{background:#fff;border:2px solid #CFE3BE;border-radius:22px;padding:1.2rem;display:flex;flex-direction:column;gap:.5rem}
+.way h2{font-size:1.25rem;color:#2E5A34;margin:0}
+.way p{margin:0;color:#3d4a40}
+.way .button{margin-top:auto;align-self:flex-start}
+.way-ic{font-size:2rem;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:#EAF4E1;border:2px dashed #9CCB5B}
+.way-main{background:#FDEBD3;border-color:#F29B38}
+.way-main .way-ic{background:#fff;border-color:#F29B38}
+.ways-note{text-align:center;margin-top:1.4rem;color:#56685A}
+@media (max-width:860px){#contact .ways{grid-template-columns:1fr}}
