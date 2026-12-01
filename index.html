@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>המרכז הפדגוגי של הכפר הירוק</title>
-<meta name="description" content="המרכז הפדגוגי של בית הספר הכפר הירוק: הצוות, הקורסים למורות ולמורים, לוח הזמנים, ההזמנה למליאה והסרטון.">
+<title>המזכירות הפדגוגית של הכפר הירוק</title>
+<meta name="description" content="המזכירות הפדגוגית של בית הספר הכפר הירוק: הצוות, הקורסים למורות ולמורים, לוח הזמנים, ההזמנה למליאה והסרטון.">
 <meta name="theme-color" content="#FFF7E4">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="preload" href="fonts/frank-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/assistant-hebrew.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
 <header class="masthead">
   <a class="brand" href="#home">
     <img src="img/logo.jpg" alt="" width="563" height="563">
-    <span class="brand-text"><span class="brand-name">המרכז הפדגוגי</span><span class="brand-sub">של הכפר הירוק</span></span>
+    <span class="brand-text"><span class="brand-name">המזכירות הפדגוגית</span><span class="brand-sub">של הכפר הירוק</span></span>
   </a>
   <nav class="tabs-wrap" aria-label="לשוניות האתר">
     <div class="tabs" role="tablist" aria-label="לשוניות האתר">
@@ -27,6 +27,7 @@
       <a role="tab" id="tab-video" href="#video" aria-controls="video" class="tab">סרטון</a>
       <a role="tab" id="tab-links" href="#links" aria-controls="links" class="tab">קישורים</a>
       <a role="tab" id="tab-contact" href="#contact" aria-controls="contact" class="tab">יצירת קשר</a>
+      <a class="tab tab-kfar" href="kfar-digital/">💻 הכפר הדיגיטלי</a>
     </div>
   </nav>
 </header>
@@ -35,15 +36,25 @@
 
   <section id="home" class="panel" role="tabpanel" aria-labelledby="tab-home">
     <div class="intro">
-      <img class="intro-logo" src="img/logo.jpg" alt="לוגו המרכז הפדגוגי" width="563" height="563">
+      <img class="intro-logo" src="img/logo.jpg" alt="לוגו המזכירות הפדגוגית" width="563" height="563">
       <div class="intro-text">
         <p class="kicker">בית הספר הכפר הירוק</p>
-        <h1>המרכז הפדגוגי של הכפר הירוק</h1>
-        <p class="lead">המרכז מזמין את כל המורות והמורים של בית הספר ללמוד, לחשוב וליצור יחד.</p>
+        <h1>המזכירות הפדגוגית של הכפר הירוק</h1>
+        <p class="lead">המזכירות הפדגוגית מזמינה את כל המורות והמורים של בית הספר ללמוד, לחשוב וליצור יחד.</p>
       </div>
     </div>
 
-    <ul class="strip" aria-label="צוות המרכז">
+    <a class="kfar-banner" href="kfar-digital/">
+      <img src="kfar-digital/logo.webp" alt="לוגו הכפר הדיגיטלי" width="160" height="160">
+      <span class="kb-text">
+        <span class="kb-kicker">חדש באתר</span>
+        <span class="kb-title">הכפר הדיגיטלי</span>
+        <span class="kb-lead">כלים ומדריכים למורי הכפר, במקום אחד: כלי גוגל, בינה מלאכותית, סוכנים חכמים, פדגוגיה אנושית ושיתופים של מורים. האתר מתעדכן כל הזמן.</span>
+        <span class="kb-go">כניסה לכפר הדיגיטלי ←</span>
+      </span>
+    </a>
+
+    <ul class="strip" aria-label="צוות המזכירות">
         <li><img src="img/team/dafna.jpg" alt="" width="640" height="640"><span>דפנה מנור</span></li>
         <li><img src="img/team/amos.jpg" alt="" width="640" height="640"><span>עמוס גולן</span></li>
         <li><img src="img/team/ayelet.jpg" alt="" width="640" height="640"><span>אילת מרום</span></li>
@@ -325,14 +336,14 @@
 
   <section id="schedule" class="panel" role="tabpanel" aria-labelledby="tab-schedule">
     <h1 class="page-title">לוח זמנים</h1>
-    <p class="lead">המועדים של המרכז במקום אחד. תאריכים שעוד לא נקבעו יתעדכנו כאן.</p>
+    <p class="lead">המועדים של המזכירות במקום אחד. תאריכים שעוד לא נקבעו יתעדכנו כאן.</p>
     <ol class="timeline" id="timeline"></ol>
     <noscript><p>לוח הזמנים מוצג כשהדפדפן מאפשר JavaScript.</p></noscript>
   </section>
 
   <section id="video" class="panel" role="tabpanel" aria-labelledby="tab-video">
     <h1 class="page-title">הסרטון</h1>
-    <p class="lead">ההזמנה של המרכז הפדגוגי, בסרטון קצר.</p>
+    <p class="lead">ההזמנה שלנו, בסרטון קצר.</p>
     <div class="video-frame"><video controls playsinline preload="metadata" poster="media/poster.jpg?v=12" width="720" height="1280"><source src="media/merkaz_pedagogi.mp4?v=12" type="video/mp4">הדפדפן לא מצליח להציג את הסרטון. <a href="media/merkaz_pedagogi.mp4?v=12">להורדת הסרטון</a></video></div>
     <h2 class="video-sub">הסרטון של הקורס בינגוגיה</h2>
     <div class="video-frame"><video controls playsinline preload="none" poster="media/bingogia-poster.jpg?v=4" width="720" height="1280"><source src="media/bingogia.mp4?v=7" type="video/mp4">הדפדפן לא מצליח להציג את הסרטון. <a href="media/bingogia.mp4?v=7">להורדת הסרטון</a></video></div>
@@ -353,15 +364,13 @@
       <p><a class="button primary big reg-btn" data-reg="bingogia" href="#course-mi">✍️ להרשמה במצפן · 209214</a></p>
       <p class="reg-first">נרשמתם במצפן? מלאו גם את טופס הפרטים הקצר שלנו:</p>
       <p><a class="button reg-btn" data-reg="bingogia-form" href="#course-mi">📝 לטופס הפרטים</a></p>
-      <p class="small">פרטי הרישום לכל קורס יפורסמו כאן. בכל שאלה, צוות המרכז ישמח לעזור.</p>
+      <p class="small">פרטי הרישום לכל קורס יפורסמו כאן. בכל שאלה, צוות המזכירות ישמח לעזור.</p>
           </article>
     <ul class="link-list">
       <li><a class="link-card" href="https://poh.education.gov.il/professional-development/compass-system/" target="_blank" rel="noopener"><span class="lc-title">מערכת מצפן</span><span class="lc-desc">תכנון, רישום וניהול של הפיתוח המקצועי. הכניסה אחרי הזדהות.</span><span class="lc-host">poh.education.gov.il</span></a></li>
       <li><a class="link-card" href="https://poh.education.gov.il/" target="_blank" rel="noopener"><span class="lc-title">פורטל עובדי הוראה</span><span class="lc-desc">מידע אישי, פניות והודעות לעובדי הוראה.</span><span class="lc-host">poh.education.gov.il</span></a></li>
       <li><a class="link-card" href="https://pop.education.gov.il/" target="_blank" rel="noopener"><span class="lc-title">המרחב הפדגוגי</span><span class="lc-desc">רעיונות, פעילויות וכלים להוראה, לפי תחומי דעת ושלבי חינוך.</span><span class="lc-host">pop.education.gov.il</span></a></li>
       <li><a class="link-card" href="https://pop.education.gov.il/teaching-tools/ai-education/" target="_blank" rel="noopener"><span class="lc-title">בינה מלאכותית בחינוך</span><span class="lc-desc">העמוד של משרד החינוך על בינה מלאכותית בהוראה, במרחב הפדגוגי.</span><span class="lc-host">pop.education.gov.il</span></a></li>
-      <li><a class="link-card" href="skills-gemini/"><span class="lc-title">מדריך: סקילים בג׳מיני</span><span class="lc-desc">מתקינים פעם אחת, וג׳מיני עובד לפי ההוראות שלכם. סרטון, ארבעה צעדים ושני סקילים להורדה.</span><span class="lc-host">המרכז הפדגוגי</span></a></li>
-      <li><a class="link-card" href="https://discovery.glide.page/" target="_blank" rel="noopener"><span class="lc-title">יומן כתיבה וגילוי</span><span class="lc-desc">היומן הדיגיטלי שבנה אבי תירוש, חלק מהקורס בינגוגיה.</span><span class="lc-host">discovery.glide.page</span></a></li>
     </ul>
   </section>
 
@@ -369,8 +378,8 @@
   <section id="contact" class="panel" role="tabpanel" aria-labelledby="tab-contact">
     <h1 class="page-title">יצירת קשר</h1>
     <article class="contact">
-      <p class="contact-main">לפרטים והרשמה פנו לצוות המרכז</p>
-      <p>אפשר לפנות לכל אחד מחברי צוות המרכז, או למובילי הקורסים:</p>
+      <p class="contact-main">לפרטים והרשמה פנו לצוות המזכירות</p>
+      <p>אפשר לפנות לכל אחד מחברי צוות המזכירות, או למובילי הקורסים:</p>
       <ul class="contact-list">
         <li><span>בינגוגיה · פדגוגיה אנושית – בינה מלאכותית</span><strong>חגית ברגמן ואבי תירוש</strong></li>
       </ul>
@@ -389,9 +398,10 @@
 
 <footer class="site-footer">
   <img src="img/branch.svg" alt="" width="120" height="40">
-  <p>המרכז הפדגוגי של הכפר הירוק</p>
+  <p>המזכירות הפדגוגית של הכפר הירוק · <a href="kfar-digital/">💻 הכפר הדיגיטלי</a></p>
   <p class="credit">הוכן ע״י חגית ברגמן ו-TAB (עוזר אישי מבוסס בינה מלאכותית)</p>
 </footer>
+<nav class="fabs" aria-label="ניווט מהיר"><a class="fab" href="#home">🏠 ראשי</a><a class="fab fab-kfar" href="kfar-digital/">💻 הכפר הדיגיטלי</a></nav>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <script src="script.js?v=4"></script>
 </body>

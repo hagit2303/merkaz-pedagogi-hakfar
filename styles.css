@@ -303,3 +303,20 @@ main:focus,[tabindex="-1"]:focus{outline:none}
 .reg-title{margin:0 0 .3em;font-size:1.15rem}
 .reg-steps{margin:0 0 14px;padding-inline-start:1.3em}
 .reg-steps li{margin:.25em 0}
+
+/* הכפר הדיגיטלי: באנר, לשונית וכפתורי חזרה */
+.tab-kfar{color:#fff;background:var(--clay);border-radius:999px;padding:6px 14px;margin:4px 6px 10px;align-self:center}
+.tab-kfar:hover{color:#fff;background:var(--olive-dark)}
+.kfar-banner{display:grid;grid-template-columns:160px 1fr;gap:22px;align-items:center;margin:26px 0 8px;padding:20px 22px;background:#EAF4E1;border:2.5px solid #3E8E41;border-radius:24px;text-decoration:none;color:var(--ink);box-shadow:0 5px 0 #2E5A34;transition:transform .15s}
+.kfar-banner:hover{transform:translateY(-3px);color:var(--ink)}
+.kfar-banner img{width:160px;height:160px;border-radius:50%;background:#fff;object-fit:contain}
+.kb-text{display:flex;flex-direction:column;gap:6px}
+.kb-kicker{align-self:flex-start;background:#F29B38;color:#2A1A06;font-weight:800;font-size:.85rem;padding:2px 12px;border-radius:999px}
+.kb-title{font-family:var(--display);font-weight:900;font-size:clamp(1.9rem,6vw,2.6rem);color:#2E5A34;line-height:1.1}
+.kb-lead{color:var(--muted);font-size:1.08rem}
+.kb-go{align-self:flex-start;background:#3E8E41;color:#fff;font-weight:800;padding:9px 20px;border-radius:999px;margin-top:4px}
+@media (max-width:620px){.kfar-banner{grid-template-columns:1fr;justify-items:center;text-align:center}.kfar-banner img{width:120px;height:120px}.kb-kicker,.kb-go{align-self:center}}
+.fabs{position:fixed;bottom:14px;inset-inline-end:14px;z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.fab{background:var(--ink);color:var(--paper);padding:9px 16px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.fab:hover{color:var(--paper);background:var(--olive-dark)}
+.fab-kfar{background:#3E8E41}
