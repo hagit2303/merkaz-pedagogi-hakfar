@@ -454,3 +454,4 @@ h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-wei
 .recap summary{cursor:pointer;font-weight:800;color:#2E5A34;padding:.2rem 0}
 .recap ul{margin:.4rem 0;padding-inline-start:1.1rem}
 .recap li{margin-bottom:.45rem;line-height:1.5}
+.ico-inline{display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #2E5A34;border-radius:50%;padding:3px;width:28px;height:28px;color:#1F3A24;margin:0 2px}
