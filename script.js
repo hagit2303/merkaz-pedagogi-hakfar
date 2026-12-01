@@ -210,3 +210,17 @@ var BINGOGIA_DATES = [
   renderSchedule();
   show(currentId(), { initial: true });
 })();
+
+/* ===== מה חדש: המפגש הבא של בינגוגיה ===== */
+(function () {
+  var el = document.getElementById('next-meeting');
+  if (!el || typeof BINGOGIA_DATES === 'undefined') return;
+  var DAYS = ['ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שבת'];
+  var t = new Date(); t.setHours(0, 0, 0, 0);
+  var next = BINGOGIA_DATES.map(function (x) { var p = x.date.split('-'); return { d: new Date(+p[0], +p[1] - 1, +p[2]), note: x.note }; })
+    .filter(function (x) { return x.d >= t; }).slice(0, 2);
+  if (!next.length) { el.textContent = 'הקורס הסתיים. תודה לכל המשתתפים 💚'; return; }
+  function f(x) { var s = 'יום ' + DAYS[x.d.getDay()] + ', ' + x.d.getDate() + '.' + (x.d.getMonth() + 1); return x.note ? s + ' (' + x.note + ')' : s; }
+  var isToday = next[0].d.getTime() === t.getTime();
+  el.innerHTML = '<b>' + (isToday ? '📍 היום יש מפגש!' : '📍 המפגש הבא:') + '</b> ' + (isToday ? '' : f(next[0])) + (next[1] ? '<br>ואחריו: ' + f(next[1]) : '') + '<br><span class="small">14:25–16:20 · מעבדת כימיה</span>';
+})();

@@ -389,3 +389,19 @@ h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-wei
 .tab.tab-kfar{background:transparent!important;color:#3E8E41!important;border:1.5px solid #3E8E41;padding:4px 12px}
 .tab.tab-kfar:hover{background:#EAF4E1!important}
 .fab.fab-kfar{background:#fff;color:#2E5A34;border:2px solid #3E8E41}
+
+/* מה חדש עכשיו */
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1rem}
+.news-card{background:#fff;border:2px solid #CFE3BE;border-radius:22px;padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem}
+.news-card h3{font-size:1.3rem;color:#2E5A34;margin:0}
+.news-card p{margin:0;color:#3d4a40}
+.news-card .button{margin-top:auto;align-self:flex-start}
+.news-tag{align-self:flex-start;background:#EAF4E1;color:#2E5A34;border-radius:999px;padding:.2rem .75rem;font-weight:700;font-size:.85rem}
+.news-comp{background:#FDEBD3;border:2.5px solid #F29B38}
+.news-comp .news-tag{background:#F29B38;color:#2A1A06}
+.news-comp h3{font-size:1.5rem}
+.news-next{background:#F4F9EF;border-radius:12px;padding:.5rem .7rem}
+.news-next .small{font-size:.85rem;color:#56685A}
+@media (max-width:860px){.news-grid{grid-template-columns:1fr}}
+.tab.tab-kfar{border:none!important;color:#3E8E41!important;font-weight:600}
+#home .news,#home .site-guide{max-width:none;width:100%}
