@@ -437,3 +437,6 @@ h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-wei
 .way-main .way-ic{background:#fff;border-color:#F29B38}
 .ways-note{text-align:center;margin-top:1.4rem;color:#56685A}
 @media (max-width:860px){#contact .ways{grid-template-columns:1fr}}
+.mi-community .ways{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.way h3{font-size:1.2rem;color:#2E5A34;margin:0}
+@media (max-width:700px){.mi-community .ways{grid-template-columns:1fr}}
