@@ -28,7 +28,7 @@ window.GUIDE = {
     },
     kfar: {
       label: "מורי הכפר הירוק", emoji: "🌳", logo: "",
-      hello: "מורות ומורים יקרים, הכנתי לכם שני סקילים:",
+      hello: "מורות ומורים יקרים, הכנתי לכם שלושה סקילים:",
       sign: "חגית ברגמן",
       skills: [
         { name: "שיחות להורים", slug: "hoda-lehorim", link: "skills/hoda-lehorim.zip",
@@ -38,7 +38,11 @@ window.GUIDE = {
         { name: "מדברים תקשורת", slug: "medabrim-tikshoret", link: "https://gemini.google.com/customize/skills/d/16kzGZ8VwnRxXNIPDVfse0tF6ELQ-E0o4?usp=sharing", gift: true,
           what: "הודעות לפי ארבעה סגנונות תקשורת: משימתי, מקדם, תומך ומנתח. לקבוצה: הודעה אחת שמדברת לכולם. לאדם אחד: בשפה של הסגנון שלו.",
           tryit: "@medabrim-tikshoret תכתוב הודעה לכל ההורים על [הנושא]",
-          note: "מבוסס על מודל Social Styles (Merrill & Reid), בעיבוד של חגית ברגמן." }
+          note: "מבוסס על מודל Social Styles (Merrill & Reid), בעיבוד של חגית ברגמן." },
+        { name: "בונה המצגות אבי תירוש", slug: "avi-tirosh-presentations", link: "skills/avi-tirosh-presentations.zip",
+          what: "מדביקים תוכן של מצגת, וג׳מיני מחזיר מצגת מעוצבת ב-Canvas: בהירה ונקייה, עם ציורי קו בסגנון גיר, כמו מצגות המרכז הפדגוגי.",
+          tryit: "@avi-tirosh-presentations תעצב מצגת מהתוכן הזה: [שקף 1 – כותרת, נקודות, משפט מוביל]",
+          note: "עובד גם ב-Claude וב-ChatGPT. הוראות התקנה בקובץ INSTALL.md שבתיקייה." }
       ]
     }
   }
