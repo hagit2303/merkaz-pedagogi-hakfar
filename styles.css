@@ -351,3 +351,11 @@ h1{color:var(--olive)}
 /* כתב יד בכותרות */
 h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-weight:700!important}
 .journal-btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* אודות */
+.about-list{display:grid;gap:12px;padding-inline-start:1.2rem;margin:0}
+.dna{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:14px}
+.dna li{display:flex;gap:12px;align-items:flex-start;background:#EAF4E1;border:2px solid #3E8E41;border-radius:20px;padding:16px}
+.dna-ic{font-size:1.8rem;line-height:1}
+.dna h3{font-family:'Playpen Sans Hebrew',var(--display);color:#2E5A34;margin:0 0 4px;font-size:1.2rem}
+.dna p{margin:0;color:var(--muted)}

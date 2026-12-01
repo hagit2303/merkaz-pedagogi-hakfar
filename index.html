@@ -24,10 +24,8 @@
   <nav class="tabs-wrap" aria-label="לשוניות האתר">
     <div class="tabs" role="tablist" aria-label="לשוניות האתר">
       <a role="tab" id="tab-home" href="#home" aria-controls="home" class="tab">ראשי</a>
-      <a role="tab" id="tab-courses" href="#courses" aria-controls="courses" class="tab">קורסים</a>
-      <a role="tab" id="tab-schedule" href="#schedule" aria-controls="schedule" class="tab">לוח זמנים</a>
-      <a role="tab" id="tab-video" href="#video" aria-controls="video" class="tab">סרטון</a>
-      <a role="tab" id="tab-links" href="#links" aria-controls="links" class="tab">קישורים</a>
+      <a role="tab" id="tab-courses" href="#courses" aria-controls="courses" class="tab">השתלמויות</a>
+      <a role="tab" id="tab-about" href="#about" aria-controls="about" class="tab">אודות</a>
       <a role="tab" id="tab-contact" href="#contact" aria-controls="contact" class="tab">יצירת קשר</a>
       <a class="tab tab-kfar" href="kfar-digital/">💻 הכפר הדיגיטלי</a>
     </div>
@@ -65,7 +63,6 @@
         <li><img src="img/team/avi.jpg" alt="" width="640" height="640"><span>אבי תירוש</span></li>
         <li><img src="img/team/hagit.jpg" alt="" width="640" height="640"><span>חגית ברגמן</span></li>
     </ul>
-    <p class="strip-note">הדיוקנאות צוירו בידי אבי תירוש</p>
 
     <section class="block video-block home-video" aria-label="הסרטון של הקורס בינגוגיה">
       <div class="video-frame"><video controls playsinline preload="metadata" poster="media/bingogia-poster.jpg?v=4" width="720" height="1280"><source src="media/bingogia.mp4?v=7" type="video/mp4">הדפדפן לא מצליח להציג את הסרטון.</video></div>
@@ -89,8 +86,8 @@
   </section>
 
   <section id="courses" class="panel" role="tabpanel" aria-labelledby="tab-courses">
-    <h1 class="page-title">קורסים</h1>
-    <p class="lead">קורסים לפיתוח מקצועי למורות ולמורים של בית הספר. בכל קורס יש עמוד עם כל הפרטים.</p>
+    <h1 class="page-title">השתלמויות</h1>
+    <p class="lead">כל ההשתלמויות של המרכז הפדגוגי במקום אחד: הקורסים, לוח הזמנים, ההרשמה והקישורים. בכל קורס יש עמוד עם כל הפרטים.</p>
     <div class="course-cards">
       <a class="course-card" href="#course-mi">
         <div class="cc-img pair"><img src="img/team/hagit.jpg" alt="" width="640" height="640" loading="lazy"><img src="img/team/avi.jpg" alt="" width="640" height="640" loading="lazy"></div>
@@ -113,6 +110,35 @@
         </div>
       </a>
     </div>
+    <section class="block" id="schedule">
+    <h2 class="rule-title">🗓️ לוח זמנים</h2>
+    <p class="lead">המועדים של המרכז במקום אחד. תאריכים שעוד לא נקבעו יתעדכנו כאן.</p>
+    <ol class="timeline" id="timeline"></ol>
+    <noscript><p>לוח הזמנים מוצג כשהדפדפן מאפשר JavaScript.</p></noscript>
+    </section>
+    <section class="block" id="links">
+    <h2 class="rule-title">🔗 הרשמה וקישורים שימושיים</h2>
+    <article class="howto" id="register">
+      <p class="eyebrow">איך נרשמים</p>
+      <h2>נרשמים לקורס דרך מצפן</h2>
+      <p><b>שם הקורס:</b> התיישבותי - הכפר הירוק: פדגוגיה אנושית - בינה מלאכותית<br><b>מספר פתרון הלמידה:</b> <b style="font-size:1.4em">209214</b></p>
+      <ol class="howto-steps">
+        <li>נכנסים למערכת מצפן בפורטל עובדי הוראה.</li>
+        <li>מזדהים עם פרטי ההזדהות של משרד החינוך.</li>
+        <li>בשדה החיפוש מקלידים רק את המספר 209214, ונרשמים.</li>
+      </ol>
+      <p><a class="button primary big reg-btn" data-reg="bingogia" href="#course-mi">✍️ להרשמה במצפן · 209214</a></p>
+      <p class="reg-first">נרשמתם במצפן? מלאו גם את טופס הפרטים הקצר שלנו:</p>
+      <p><a class="button reg-btn" data-reg="bingogia-form" href="#course-mi">📝 לטופס הפרטים</a></p>
+      <p class="small">פרטי הרישום לכל קורס יפורסמו כאן. בכל שאלה, צוות המרכז ישמח לעזור.</p>
+          </article>
+    <ul class="link-list">
+      <li><a class="link-card" href="https://poh.education.gov.il/professional-development/compass-system/" target="_blank" rel="noopener"><span class="lc-title">מערכת מצפן</span><span class="lc-desc">תכנון, רישום וניהול של הפיתוח המקצועי. הכניסה אחרי הזדהות.</span><span class="lc-host">poh.education.gov.il</span></a></li>
+      <li><a class="link-card" href="https://poh.education.gov.il/" target="_blank" rel="noopener"><span class="lc-title">פורטל עובדי הוראה</span><span class="lc-desc">מידע אישי, פניות והודעות לעובדי הוראה.</span><span class="lc-host">poh.education.gov.il</span></a></li>
+      <li><a class="link-card" href="https://pop.education.gov.il/" target="_blank" rel="noopener"><span class="lc-title">המרחב הפדגוגי</span><span class="lc-desc">רעיונות, פעילויות וכלים להוראה, לפי תחומי דעת ושלבי חינוך.</span><span class="lc-host">pop.education.gov.il</span></a></li>
+      <li><a class="link-card" href="https://pop.education.gov.il/teaching-tools/ai-education/" target="_blank" rel="noopener"><span class="lc-title">בינה מלאכותית בחינוך</span><span class="lc-desc">העמוד של משרד החינוך על בינה מלאכותית בהוראה, במרחב הפדגוגי.</span><span class="lc-host">pop.education.gov.il</span></a></li>
+    </ul>
+    </section>
   </section>
 
   <section id="course-mi" class="panel course" role="tabpanel" aria-labelledby="tab-courses">
@@ -342,46 +368,43 @@
     </section>
   </section>
 
-  <section id="schedule" class="panel" role="tabpanel" aria-labelledby="tab-schedule">
-    <h1 class="page-title">לוח זמנים</h1>
-    <p class="lead">המועדים של המרכז במקום אחד. תאריכים שעוד לא נקבעו יתעדכנו כאן.</p>
-    <ol class="timeline" id="timeline"></ol>
-    <noscript><p>לוח הזמנים מוצג כשהדפדפן מאפשר JavaScript.</p></noscript>
-  </section>
 
-  <section id="video" class="panel" role="tabpanel" aria-labelledby="tab-video">
-    <h1 class="page-title">הסרטון</h1>
-    <p class="lead">ההזמנה של המרכז הפדגוגי, בסרטון קצר.</p>
-    <div class="video-frame"><video controls playsinline preload="metadata" poster="media/poster.jpg?v=12" width="720" height="1280"><source src="media/merkaz_pedagogi.mp4?v=12" type="video/mp4">הדפדפן לא מצליח להציג את הסרטון. <a href="media/merkaz_pedagogi.mp4?v=12">להורדת הסרטון</a></video></div>
+
+
+
+  <section id="about" class="panel" role="tabpanel" aria-labelledby="tab-about">
+    <h1 class="page-title">אודות המרכז הפדגוגי</h1>
+    <p class="lead">המרכז הפדגוגי של הכפר הירוק הוא בית לפיתוח המקצועי של המורות והמורים שלנו. צוות היגוי קטן מבית הספר, שמקשיב למה שקורה בכיתות ובחדר המורים, ובונה מזה למידה, ליווי ותמיכה.</p>
+
+    <section class="block about-what">
+      <h2 class="rule-title">מה אנחנו עושים</h2>
+      <ul class="about-list">
+        <li><b>בונים השתלמויות</b> שנולדות מהצרכים של הצוות. בשנה שעברה למדנו יחד את כלי גוגל, ובסוף השנה הצגנו את התוצרים ביריד מורים. השנה פתחנו את <a href="#course-mi">בינגוגיה</a>, השתלמות על פדגוגיה אנושית ובינה מלאכותית.</li>
+        <li><b>מלווים את המחנכים</b> בנושאים שעולים מהשטח, כמו <a href="#course-democracy">ההשתלמות בחינוך לדמוקרטיה</a> שקיימנו עם המגדלור והחלוץ.</li>
+        <li><b>מתרגמים חדשנות לכיתה:</b> כלים, מדריכים קצרים ורעיונות לשיעור, שמתעדכנים כל הזמן ב<a href="kfar-digital/">כפר הדיגיטלי</a>.</li>
+        <li><b>תומכים ביום-יום:</b> שאלה, תקלה או רעיון? אפשר לפנות לכל אחד מחברי הצוות.</li>
+      </ul>
+    </section>
+
+    <section class="block about-dna">
+      <h2 class="rule-title">הדנ״א שלנו</h2>
+      <ol class="dna">
+        <li><span class="dna-ic" aria-hidden="true">🌱</span><div><h3>האדם במרכז</h3><p>קודם כל המורה והתלמיד. הטכנולוגיה, וגם הבינה המלאכותית, היא כלי שמגביר את מה שאנושי בהוראה, ולא מחליף אותו.</p></div></li>
+        <li><span class="dna-ic" aria-hidden="true">🏫</span><div><h3>מהכיתה ובשביל הכיתה</h3><p>כל השתלמות מתחילה בשאלה אמיתית מהשטח, ונגמרת במשהו שאפשר לקחת מחר לשיעור.</p></div></li>
+        <li><span class="dna-ic" aria-hidden="true">🤝</span><div><h3>לומדים יחד</h3><p>מורים מלמדים מורים. משתפים, מתנסים, טועים ומצליחים, כקהילה אחת.</p></div></li>
+        <li><span class="dna-ic" aria-hidden="true">🧭</span><div><h3>ערכים ושיח</h3><p>לצד הכלים, מקום לשאלות של זהות, ערכים ודמוקרטיה, ולשיחה פתוחה ומכבדת.</p></div></li>
+        <li><span class="dna-ic" aria-hidden="true">🔄</span><div><h3>ליווי לאורך זמן</h3><p>לא מפגש חד-פעמי. ליווי, חומרים ומדריכים שנשארים זמינים ומתעדכנים.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="block about-video">
+      <h2 class="rule-title">ההזמנה שלנו, בסרטון</h2>
+        <div class="video-frame"><video controls playsinline preload="metadata" poster="media/poster.jpg?v=12" width="720" height="1280"><source src="media/merkaz_pedagogi.mp4?v=12" type="video/mp4">הדפדפן לא מצליח להציג את הסרטון. <a href="media/merkaz_pedagogi.mp4?v=12">להורדת הסרטון</a></video></div>
     <h2 class="video-sub">הסרטון של הקורס בינגוגיה</h2>
     <div class="video-frame"><video controls playsinline preload="none" poster="media/bingogia-poster.jpg?v=4" width="720" height="1280"><source src="media/bingogia.mp4?v=7" type="video/mp4">הדפדפן לא מצליח להציג את הסרטון. <a href="media/bingogia.mp4?v=7">להורדת הסרטון</a></video></div>
     <p class="center"><a class="button" href="#course-mi">לעמוד הקורס בינגוגיה ←</a></p>
+    </section>
   </section>
-
-  <section id="links" class="panel" role="tabpanel" aria-labelledby="tab-links">
-    <h1 class="page-title">קישורים שימושיים</h1>
-    <article class="howto" id="register">
-      <p class="eyebrow">איך נרשמים</p>
-      <h2>נרשמים לקורס דרך מצפן</h2>
-      <p><b>שם הקורס:</b> התיישבותי - הכפר הירוק: פדגוגיה אנושית - בינה מלאכותית<br><b>מספר פתרון הלמידה:</b> <b style="font-size:1.4em">209214</b></p>
-      <ol class="howto-steps">
-        <li>נכנסים למערכת מצפן בפורטל עובדי הוראה.</li>
-        <li>מזדהים עם פרטי ההזדהות של משרד החינוך.</li>
-        <li>בשדה החיפוש מקלידים רק את המספר 209214, ונרשמים.</li>
-      </ol>
-      <p><a class="button primary big reg-btn" data-reg="bingogia" href="#course-mi">✍️ להרשמה במצפן · 209214</a></p>
-      <p class="reg-first">נרשמתם במצפן? מלאו גם את טופס הפרטים הקצר שלנו:</p>
-      <p><a class="button reg-btn" data-reg="bingogia-form" href="#course-mi">📝 לטופס הפרטים</a></p>
-      <p class="small">פרטי הרישום לכל קורס יפורסמו כאן. בכל שאלה, צוות המרכז ישמח לעזור.</p>
-          </article>
-    <ul class="link-list">
-      <li><a class="link-card" href="https://poh.education.gov.il/professional-development/compass-system/" target="_blank" rel="noopener"><span class="lc-title">מערכת מצפן</span><span class="lc-desc">תכנון, רישום וניהול של הפיתוח המקצועי. הכניסה אחרי הזדהות.</span><span class="lc-host">poh.education.gov.il</span></a></li>
-      <li><a class="link-card" href="https://poh.education.gov.il/" target="_blank" rel="noopener"><span class="lc-title">פורטל עובדי הוראה</span><span class="lc-desc">מידע אישי, פניות והודעות לעובדי הוראה.</span><span class="lc-host">poh.education.gov.il</span></a></li>
-      <li><a class="link-card" href="https://pop.education.gov.il/" target="_blank" rel="noopener"><span class="lc-title">המרחב הפדגוגי</span><span class="lc-desc">רעיונות, פעילויות וכלים להוראה, לפי תחומי דעת ושלבי חינוך.</span><span class="lc-host">pop.education.gov.il</span></a></li>
-      <li><a class="link-card" href="https://pop.education.gov.il/teaching-tools/ai-education/" target="_blank" rel="noopener"><span class="lc-title">בינה מלאכותית בחינוך</span><span class="lc-desc">העמוד של משרד החינוך על בינה מלאכותית בהוראה, במרחב הפדגוגי.</span><span class="lc-host">pop.education.gov.il</span></a></li>
-    </ul>
-  </section>
-
 
   <section id="contact" class="panel" role="tabpanel" aria-labelledby="tab-contact">
     <h1 class="page-title">יצירת קשר</h1>
