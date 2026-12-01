@@ -272,6 +272,13 @@ a.tool:hover{transform:translateY(-4px);background:var(--leaf-soft)}
 .human-band ul{list-style:none;padding:0;margin:.6rem 0 .9rem;display:flex;flex-wrap:wrap;gap:.5rem}
 .human-band li{background:#fff;border:1.5px solid var(--sun);border-radius:999px;padding:.25rem .8rem;font-weight:600;font-size:.93rem}
 @media (max-width:760px){.human-band{grid-template-columns:1fr;text-align:center}.human-band .hb-pic{margin:auto;width:180px;height:160px}.human-band ul{justify-content:center}}
+.sk-slug{font-family:ui-monospace,Menlo,monospace;font-size:.85rem;opacity:.7;margin:-.3rem 0 .4rem;white-space:nowrap}
+.sk-try{background:#eef6e6;border-radius:.6rem;padding:.5rem .7rem;font-size:.92rem}
+.sk-try bdi{white-space:nowrap}
+.sk-note{font-size:.88rem;opacity:.8}
+.sk-steps li{margin-bottom:.5rem}
+.sk-chips{margin-bottom:1rem}
+.sk-chips button.on{background:var(--leaf,#3d8b3d);color:#fff}
 </style>
 
 <!-- line icons -->
@@ -306,6 +313,7 @@ a.tool:hover{transform:translateY(-4px);background:var(--leaf-soft)}
       <a href="#home" data-v="home">ראשי</a>
       <a href="#google" data-v="google">גוגל</a>
       <a href="#studywise" data-v="studywise">📝 StudyWise</a>
+      <a href="#skills" data-v="skills">🧩 סקילים</a>
       <a href="#agents" data-v="agents">סוכנים</a>
       <a href="#more" data-v="more">נעץ וקלוד</a>
       <a href="#human" data-v="human">פדגוגיה אנושית</a>
@@ -365,6 +373,7 @@ a.tool:hover{transform:translateY(-4px);background:var(--leaf-soft)}
     <div class="tools">
       <a class="tool " href="#google"><span class="t-emo">🟢</span><h3>גוגל</h3><p>ג׳מיני, המחברת, Classroom ו-Docs.</p><span class="go">כניסה ←</span></a>
       <a class="tool " href="#studywise"><span class="t-emo">📝</span><h3>StudyWise</h3><p>בונה המבחנים: מבחן ב-5 צעדים.</p><span class="go">כניסה ←</span></a>
+      <a class="tool " href="#skills"><span class="t-emo">🧩</span><span class="tag new">חדש</span><h3>סקילים לג׳מיני</h3><p>6 סקילים מוכנים: הודעות, מצגות, ביולוגיה ועוד.</p><span class="go">כניסה ←</span></a>
       <a class="tool tool-star" href="https://ozer-moatza-pedagogit.sites.tab.bot" target="_blank" rel="noopener"><span class="t-emo">🧭</span><span class="tag new">⭐ נבנה בכפר</span><h3>עוזר המועצה הפדגוגית</h3><p>הסוכן שבנינו בכפר, להכנה למועצה.</p><span class="go">לסוכן ↗</span></a>
       <a class="tool " href="#more"><span class="t-emo">📌</span><h3>נעץ</h3><p>לוח שיתופי לכיתה, חינמי.</p><span class="go">כניסה ←</span></a>
       <a class="tool " href="#agents"><span class="t-emo">🤖</span><h3>סוכנים</h3><p>עוזרים שעושים משימות במקומכם.</p><span class="go">כניסה ←</span></a>
@@ -416,6 +425,42 @@ a.tool:hover{transform:translateY(-4px);background:var(--leaf-soft)}
     </div>
   </div></section>
 </div>
+
+<!-- ================= SKILLS ================= -->
+<div class="view" id="v-skills">
+  <div class="page-hero"><div class="wrap">
+    <svg aria-hidden="true"><use href="#i-gear"/></svg>
+    <div><div class="crumb"><a href="#home">ראשי</a> · <a href="#google">גוגל</a></div>
+      <h1>🧩 סקילים לג׳מיני</h1>
+      <p>סקיל הוא מתכון קבוע שג׳מיני עובד לפיו. מתקינים פעם אחת, ולא צריך להסביר מחדש בכל שיחה.</p></div>
+  </div></div>
+  <section class="block"><div class="wrap">
+    <div class="sec-head"><h2>🛠️ איך מתקינים? 4 צעדים</h2><p>ההתקנה מהמחשב, לא מהטלפון. פעם אחת לכל סקיל.</p></div>
+    <ol class="klist sk-steps">
+      <li><b>⚡ הכי קל:</b> לוחצים על "התקנה בלחיצה", אם יש, ומאשרים בג׳מיני.</li>
+      <li><b>⬇️ או מורידים את הקובץ</b> ומחלצים אותו: במק לחיצה כפולה, בווינדוס לחצן ימני ← "חילוץ הכל".</li>
+      <li><b>⚙️ בג׳מיני:</b> הגדרות ← סקילים ← יצירה ← העלאה, ובוחרים את התיקייה. <b>לא לשכוח ללחוץ על הכפתור הכחול "יצירה"!</b></li>
+      <li><b>💬 מפעילים:</b> בשיחה כותבים <bdi dir="ltr">@</bdi>, בוחרים את הסקיל וכותבים מה רוצים.</li>
+    </ol>
+    <div class="row" style="gap:.5rem;margin-top:1rem"><a class="btn leaf" href="https://youtu.be/rbnYO3Fw9IU" target="_blank" rel="noopener">▶ סרטון: מה זה סקיל ↗</a><a class="btn" href="https://drive.google.com/file/d/1amv6QljCcVr2be-RNSpybr5FC1wQr9-o/view" target="_blank" rel="noopener">📄 איך כותבים סקיל משלכם ↗</a></div>
+  </div></section>
+  <section class="block" style="padding-top:0"><div class="wrap">
+    <div class="sec-head"><h2>📚 הספרייה</h2><p>סקילים מוכנים, להורדה חופשית.</p></div>
+    <div class="chips sk-chips" role="group" aria-label="סינון"><button type="button" class="on" data-f="all">הכל</button><button type="button" data-f="כל מקצוע">כל מקצוע</button><button type="button" data-f="ביולוגיה">🧬 ביולוגיה</button><button type="button" data-f="להתחלה">🌱 להתחלה</button></div>
+    <div class="cards sk-grid">
+      <article class="card sk-card" data-aud="כל מקצוע"><div class="meta"><span class="tag">כל מקצוע</span></div><h3>💬 מדברים תקשורת</h3><div class="sk-slug"><bdi dir="ltr">@medabrim-tikshoret</bdi></div><p>ניסוח הודעות, מיילים ושיחות לפי ארבעת סגנונות התקשורת: משימתי, מקדם, תומך ומנתח. הודעה אחת לכל ההורים שמדברת לכולם, או פנייה אישית בשפה של האדם שמולכם.</p><p class="sk-try"><b>לנסות:</b> <bdi dir="ltr">@medabrim-tikshoret</bdi> תכתוב הודעה לכל ההורים על הטיול בשבוע הבא</p><p class="sk-note">מבוסס על מודל Social Styles (Merrill &amp; Reid), בעיבוד של חגית ברגמן.</p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="https://gemini.google.com/customize/skills/d/16kzGZ8VwnRxXNIPDVfse0tF6ELQ-E0o4?usp=sharing" target="_blank" rel="noopener">⚡ התקנה בלחיצה ↗</a><a class="btn" href="../skills-gemini/skills/medabrim-tikshoret.zip" download>⬇️ הורדת הקובץ</a></div></article>
+      <article class="card sk-card" data-aud="כל מקצוע"><div class="meta"><span class="tag">כל מקצוע</span></div><h3>👪 שיחות להורים</h3><div class="sk-slug"><bdi dir="ltr">@hoda-lehorim</bdi></div><p>שיחה קשה, עדכון או חיזוק. ג׳מיני שואל קודם מה קרה ומה המטרה, ורק אז מנסח הודעה או נקודות לשיחה, בטון חם, ענייני ומכבד.</p><p class="sk-try"><b>לנסות:</b> <bdi dir="ltr">@hoda-lehorim</bdi> אני צריכ/ה לדבר עם הורה על [מה קרה, בלי שם התלמיד/ה]</p><p class="sk-note">🔒 בלי שם מלא של תלמיד/ה ובלי פרטים מזהים.</p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="../skills-gemini/skills/hoda-lehorim.zip" download>⬇️ הורדת הקובץ</a></div></article>
+      <article class="card sk-card" data-aud="כל מקצוע"><div class="meta"><span class="tag">כל מקצוע</span></div><h3>📊 מצגת מנצחת</h3><div class="sk-slug"><bdi dir="ltr">@matzeget-menatzachat</bdi></div><p>מרעיון למצגת שלא נראית גנרית: 3–4 שאלות, רעיון מרכזי עם מטאפורה, שלוש פתיחות ושלושה כיווני עיצוב לבחירה. רק אחרי האישור נבנית המצגת ב-Canvas.</p><p class="sk-try"><b>לנסות:</b> <bdi dir="ltr">@matzeget-menatzachat</bdi> תכין לי מצגת לשיעור על [הנושא] לכיתה [ט׳]</p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="../skills-gemini/skills/matzeget-menatzachat.zip" download>⬇️ הורדת הקובץ</a></div></article>
+      <article class="card sk-card" data-aud="להתחלה"><div class="meta"><span class="tag new">להתחלה</span></div><h3>🌱 מה זה סקיל? הסקיל הראשון שלי</h3><div class="sk-slug"><bdi dir="ltr">@ma-ze-skill</bdi></div><p>מסביר בשפה פשוטה מה זה סקיל, ומראיין אתכם צעד אחר צעד עד שנכתב הסקיל הראשון שלכם, מותאם לעבודה שלכם.</p><p class="sk-try"><b>לנסות:</b> <bdi dir="ltr">@ma-ze-skill</bdi> אני רוצה סקיל ל[משהו שאני עושה כל שבוע]</p><p class="sk-note">מומלץ להתחיל ממנו.</p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="../skills-gemini/skills/ma-ze-skill.zip" download>⬇️ הורדת הקובץ</a></div></article>
+      <article class="card sk-card" data-aud="ביולוגיה"><div class="meta"><span class="tag">ביולוגיה</span></div><h3>🧬 ביולוגיה בלי טלאולוגיה</h3><div class="sk-slug"><bdi dir="ltr">@bio-bli-teleologia</bdi></div><p>כל טקסט ביולוגי נכתב כמנגנון, סיבה ותוצאה, בלי "כדי" ובלי "התא רוצה". בודק גם טקסט שתדביקו ומחזיר טבלה: ניסוח בעייתי מול ניסוח מתוקן.</p><p class="sk-try"><b>לנסות:</b> <bdi dir="ltr">@bio-bli-teleologia</bdi> תבדוק את הטקסט הזה: [מדביקים פסקה מדף עבודה]</p><p class="sk-note">פועל לבד בכל בקשה בביולוגיה.</p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="../skills-gemini/skills/bio-bli-teleologia.zip" download>⬇️ הורדת הקובץ</a></div></article>
+      <article class="card sk-card" data-aud="ביולוגיה"><div class="meta"><span class="tag">ביולוגיה</span></div><h3>⚖️ השוואת תוכניות הלימודים</h3><div class="sk-slug"><bdi dir="ltr">@hashvaat-tochniot</bdi></div><p>התוכנית הישנה מול החדשה: מה נשאר, מה נוסף, מה הוצא ומה עבר מקום, בתוכן ובמיומנויות. עונה רק מתוך המסמכים שמצרפים.</p><p class="sk-try"><b>לנסות:</b> <bdi dir="ltr">@hashvaat-tochniot</bdi> האם מיוזה עדיין בתוכנית החדשה?</p><p class="sk-note">📎 מצרפים לשיחה את מסמכי התוכניות.</p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="../skills-gemini/skills/hashvaat-tochniot.zip" download>⬇️ הורדת הקובץ</a></div></article>
+    </div>
+    <p class="sw-small" style="margin-top:1rem">🔒 לא כותבים בשיחה עם ג׳מיני שמות מלאים של תלמידים או פרטים מזהים.</p>
+  </div></section>
+</div>
+<script>
+(function(){var w=document.querySelector('.sk-chips');if(!w)return;w.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;w.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});var f=b.dataset.f;document.querySelectorAll('.sk-card').forEach(function(c){c.hidden=!(f==='all'||c.dataset.aud===f)})})})();
+</script>
 
 <!-- ================= COMPETITION ================= -->
 <div class="view" id="v-competition">
@@ -500,7 +545,7 @@ a.tool:hover{transform:translateY(-4px);background:var(--leaf-soft)}
     <div class="note" style="margin:.8rem 0 1rem"><b>🆕 חדש</b><p>Gemini בוחר לבד את המודל המתאים: 📍 בתיבת הכתיבה בוחרים "בחירה אוטומטית". משימה יומיומית הולכת ל-Hydrogen, ומשימה מורכבת ל-Neon החזק. (מתוך העלון של עומרי, 27.11.2026)</p></div>
     <div class="cards">
       <article class="card know"><h3>💡 3 דברים שחשוב לדעת</h3><ol class="klist"><li><b>סקילים: הוראות קבועות.</b> שומרים פעם אחת הנחיה שחוזרת על עצמה, וג׳מיני מפעיל אותה לבד כשצריך. אפשר לשתף סקיל עם הצוות.<br><span class="where">📍 מקלידים @ או / בתיבת הצ׳אט כדי להפעיל סקיל.</span><br><a class="vid" href="https://www.youtube.com/@being-a-teacher/search?query=%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%94%D7%9E%D7%9C%D7%90%20%D7%9C-Gemini%20Skills" target="_blank" rel="noopener">🎬 המדריך המלא ל-Gemini Skills</a> <small>(5.11.2026)</small></li><li><b>משימות מתוזמנות.</b> ג׳מיני עובד מאחורי הקלעים ושולח לכם תוצרים קבועים, למשל רעיונות לשיעור חינוך לפי חדשות היום.<br><span class="where">📍 בתפריט של ג׳מיני ← "משימות מתוזמנות".</span><br><a class="vid" href="https://www.youtube.com/@being-a-teacher/search?query=%D7%92%D7%B3%D7%9E%D7%99%D7%A0%D7%99%20%D7%A2%D7%95%D7%91%D7%93%20%D7%91%D7%A9%D7%91%D7%99%D7%9C%D7%9B%D7%9D%20%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99%20%D7%94%D7%A7%D7%9C%D7%A2%D7%99%D7%9D" target="_blank" rel="noopener">🎬 ג׳מיני עובד בשבילכם מאחורי הקלעים</a> <small>(18.10.2026)</small></li><li><b>מחקר מעמיק (Deep Research).</b> ג׳מיני סורק מאות אתרים במשך כמה דקות ומחזיר דוח מסודר עם מקורות.<br><span class="where">📍 לוחצים + בתיבת הצ׳אט ← Deep Research.</span><br><a class="vid" href="https://www.youtube.com/@being-a-teacher/search?query=%D7%90%D7%99%D7%9A%20%D7%9C%D7%97%D7%A7%D7%95%D7%A8%20%D7%9B%D7%9C%20%D7%A0%D7%95%D7%A9%D7%90%20%D7%9C%D7%A2%D7%95%D7%9E%D7%A7%20%D7%A2%D7%9D%20AI%3F" target="_blank" rel="noopener">🎬 איך לחקור כל נושא לעומק עם AI?</a> <small>(21.8.2026)</small></li></ol></article>
-      <article class="card"><div class="meta"><span class="tag">ג׳מיני</span><span class="tag new">סרטון</span></div><h3>סקילים בג׳מיני</h3><p>סקיל הוא סט הוראות קבוע שהעוזר זוכר, כך שלא צריך להסביר מחדש בכל פעם. בסרטון חגית מסבירה מה זה סקיל.</p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="https://drive.google.com/file/d/1IGu1pePoJZESbT7UHyLkSkJ-CLPvCM4P/view" target="_blank" rel="noopener">▶ לסרטון ↗</a><a class="btn" href="https://drive.google.com/file/d/1amv6QljCcVr2be-RNSpybr5FC1wQr9-o/view" target="_blank" rel="noopener">📄 המדריך: איך כותבים סקיל ↗</a><a class="btn" href="../skills-gemini/?c=kfar">🎁 סקילים מוכנים להורדה</a></div></article>
+      <article class="card"><div class="meta"><span class="tag">ג׳מיני</span><span class="tag new">סרטון</span></div><h3>סקילים בג׳מיני</h3><p>סקיל הוא סט הוראות קבוע שהעוזר זוכר, כך שלא צריך להסביר מחדש בכל פעם. בסרטון חגית מסבירה מה זה סקיל.</p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="https://drive.google.com/file/d/1IGu1pePoJZESbT7UHyLkSkJ-CLPvCM4P/view" target="_blank" rel="noopener">▶ לסרטון ↗</a><a class="btn" href="https://drive.google.com/file/d/1amv6QljCcVr2be-RNSpybr5FC1wQr9-o/view" target="_blank" rel="noopener">📄 המדריך: איך כותבים סקיל ↗</a><a class="btn" href="#skills">🧩 לספריית הסקילים</a></div></article>
       <article class="card"><div class="meta"><span class="tag new">מוכן</span></div><h3>ספריית פרומפטים לפי מקצוע</h3><p>מוכנים להעתקה. בוחרים מקצוע ומחליפים את מה שבקווים.</p><a class="btn leaf" href="#prompts">לספרייה</a></article>
     </div>
     <div class="more-row"><a class="btn leaf" href="#google" data-scroll="g-notebook">📓 עוברים למחברת ←</a><a class="btn" href="https://www.youtube.com/@being-a-teacher" target="_blank" rel="noopener">🎬 לערוץ של עומרי ↗</a></div>
@@ -670,7 +715,7 @@ var w=Math.floor(sun.getTime()/(7*864e5));var el=document.getElementById('rega-q
       <article class="card"><div class="meta"><span class="tag">1 · מצגת</span></div><h3>📊 המצגת לשיעור</h3><p>מקרינים בכיתה. סגנונות התקשורת בעמודים <bdi dir="ltr">10–35</bdi>.</p><a class="btn leaf" href="https://www.canva.com/design/DAHaWj2bwXk/view" target="_blank" rel="noopener">לפתיחת המצגת ↗</a></article>
       <article class="card"><div class="meta"><span class="tag">2 · אפליקציה</span></div><h3>📱 האפליקציה לתלמידים</h3><p>התלמידים עונים בטלפון ומגלים את הסגנון שלהם.</p><a class="btn leaf" href="https://claude.ai/artifact/4vE7aqF5waXiMM3NSLwmvV" target="_blank" rel="noopener">לאפליקציה ↗</a></article>
       <article class="card"><div class="meta"><span class="tag">3 · למורה</span></div><h3>📘 המדריך למחנכים</h3><p>מהלך שיעור של 45 דקות, איך עובדת האפליקציה, סיפורי מקרה לתרגול ודגשים.</p><a class="btn leaf" href="https://claude.ai/artifact/CzyearBaNQMKVCche32NJa" target="_blank" rel="noopener">למדריך ↗</a></article>
-      <article class="card"><div class="meta"><span class="tag">4 · ג׳מיני</span><span class="tag new">🎁 מתנה</span></div><h3>✍️ הסקיל "מדברים תקשורת"</h3><p>ג׳מיני מנסח הודעות, מיילים ושיחות לפי ארבעת הסגנונות: הודעה אחת לכל ההורים שמדברת לכולם, או פנייה אישית בשפה של האדם שמולכם. מפעילים בשיחה עם <bdi dir="ltr" style="white-space:nowrap">@medabrim-tikshoret</bdi></p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="https://gemini.google.com/customize/skills/d/16kzGZ8VwnRxXNIPDVfse0tF6ELQ-E0o4?usp=sharing" target="_blank" rel="noopener">⚡ התקנה בלחיצה ↗</a><a class="btn" href="../skills-gemini/skills/medabrim-tikshoret.zip" download>⬇️ הורדת הקובץ</a></div><p style="font-size:.9rem;margin-top:.5rem">💻 ההתקנה מהמחשב. <a href="../skills-gemini/?c=kfar">איך מתקינים, שלב אחר שלב ←</a></p></article>
+      <article class="card"><div class="meta"><span class="tag">4 · ג׳מיני</span><span class="tag new">🎁 מתנה</span></div><h3>✍️ הסקיל "מדברים תקשורת"</h3><p>ג׳מיני מנסח הודעות, מיילים ושיחות לפי ארבעת הסגנונות: הודעה אחת לכל ההורים שמדברת לכולם, או פנייה אישית בשפה של האדם שמולכם. מפעילים בשיחה עם <bdi dir="ltr" style="white-space:nowrap">@medabrim-tikshoret</bdi></p><div class="row" style="margin-top:auto;gap:.5rem"><a class="btn leaf" href="https://gemini.google.com/customize/skills/d/16kzGZ8VwnRxXNIPDVfse0tF6ELQ-E0o4?usp=sharing" target="_blank" rel="noopener">⚡ התקנה בלחיצה ↗</a><a class="btn" href="../skills-gemini/skills/medabrim-tikshoret.zip" download>⬇️ הורדת הקובץ</a></div><p style="font-size:.9rem;margin-top:.5rem">💻 ההתקנה מהמחשב. <a href="#skills">איך מתקינים, ועוד סקילים ←</a></p></article>
     </div>
     <p style="margin-top:1rem">👩‍🏫 רוצים לבדוק קודם את הסגנון שלכם? <a href="https://claude.ai/artifact/4ZMDu7hy3YrcfCA7nRnaJJ" target="_blank" rel="noopener">האבחון לצוות ↗</a></p>
     <p class="credit">סגנונות תקשורת, הסדנאות והחומרים נבנו בידי חגית ברגמן, בעיבוד למודל Social Styles (Merrill &amp; Reid).</p>
@@ -802,7 +847,7 @@ function renderPrompts(){
 function selectText(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
 renderPrompts();
 
-const VIEWS = ["home","google","studywise","more","agents","human","communication","competition","prompts","sharing","faq","playground","whatsapp"];
+const VIEWS = ["home","google","studywise","skills","more","agents","human","communication","competition","prompts","sharing","faq","playground","whatsapp"];
 function show(){
   const id = (location.hash || "#home").slice(1);
   const v = VIEWS.includes(id) ? id : "home";
