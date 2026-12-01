@@ -224,3 +224,17 @@ var BINGOGIA_DATES = [
   var isToday = next[0].d.getTime() === t.getTime();
   el.innerHTML = '<b>' + (isToday ? '📍 היום יש מפגש!' : '📍 המפגש הבא:') + '</b> ' + (isToday ? '' : f(next[0])) + (next[1] ? '<br>ואחריו: ' + f(next[1]) : '') + '<br><span class="small">14:25–16:20 · מעבדת כימיה</span>';
 })();
+
+/* ===== תוצרי המורים: סינון לפי כלי ===== */
+(function () {
+  var chips = document.querySelectorAll('.sc-chip');
+  Array.prototype.forEach.call(chips, function (c) {
+    c.addEventListener('click', function () {
+      var f = c.getAttribute('data-f');
+      Array.prototype.forEach.call(chips, function (x) { x.classList.toggle('on', x === c); });
+      Array.prototype.forEach.call(document.querySelectorAll('.sc-card'), function (k) {
+        k.hidden = !(f === 'all' || k.getAttribute('data-tool') === f);
+      });
+    });
+  });
+})();

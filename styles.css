@@ -406,3 +406,22 @@ h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-wei
 .tab.tab-kfar{border:none!important;color:#3E8E41!important;font-weight:600}
 #home .news,#home .site-guide{max-width:none;width:100%}
 #home .team-top{max-width:none;width:100%}
+
+/* תוצרי המורים: גלריה */
+.sc-intro{background:#FDEBD3;border:2px dashed #F29B38;border-radius:18px;padding:.9rem 1.2rem;margin-bottom:1rem}
+.sc-intro p{margin:.25rem 0 0;color:#56685A}
+.sc-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem}
+.sc-chip{font:inherit;font-weight:600;border:1.5px solid #3E8E41;background:#fff;color:#2E5A34;border-radius:999px;padding:.35rem .9rem;cursor:pointer}
+.sc-chip.on{background:#3E8E41;color:#fff}
+.sc-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1.5rem 1.2rem}
+.sc-card{position:relative;background:#fff;border:2px solid #CFE3BE;border-radius:16px;padding:1.3rem 1.1rem 1rem;display:flex;flex-direction:column;gap:.35rem;transform:rotate(-.8deg);box-shadow:0 3px 10px rgba(46,90,52,.08);transition:transform .2s}
+.sc-card:nth-child(even){transform:rotate(.9deg)}
+.sc-card:hover{transform:rotate(0) scale(1.02)}
+.sc-card .sc-pin{right:50%;transform:translateX(50%)}
+.sc-card[hidden]{display:none}
+.sc-tool{align-self:flex-start;background:#EAF4E1;color:#2E5A34;border-radius:999px;padding:.15rem .7rem;font-weight:700;font-size:.82rem}
+.sc-card h3{margin:.2rem 0 0;font-family:'Playpen Sans Hebrew','Secular One',sans-serif;color:#2E5A34;font-size:1.25rem}
+.sc-sub{margin:0;color:#F29B38;font-weight:700;font-size:.9rem}
+.sc-what{margin:0;color:#3d4a40}
+.sc-ins{margin:.3rem 0 0;background:#F4F9EF;border-radius:10px;padding:.45rem .6rem;font-size:.92rem;color:#2E5A34}
+.sc-more{text-align:center;color:#56685A;margin-top:1.6rem}
