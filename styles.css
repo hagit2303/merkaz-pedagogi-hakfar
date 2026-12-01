@@ -347,3 +347,7 @@ h1{color:var(--olive)}
 .link-card,.date-card,.howto,.contact,.block,.m-card,.course-card{border-radius:18px}
 .site-footer{border-top:1.5px dashed var(--line);background:var(--paper-2)}
 .brand img{border-radius:12px}.intro-logo{border-radius:24px;box-shadow:0 4px 16px rgba(0,0,0,.10)}
+
+/* כתב יד בכותרות */
+h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-weight:700!important}
+.journal-btns{display:flex;flex-wrap:wrap;gap:10px}
