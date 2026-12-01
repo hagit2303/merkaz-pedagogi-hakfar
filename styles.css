@@ -320,3 +320,30 @@ main:focus,[tabindex="-1"]:focus{outline:none}
 .fab{background:var(--ink);color:var(--paper);padding:9px 16px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .fab:hover{color:var(--paper);background:var(--olive-dark)}
 .fab-kfar{background:#3E8E41}
+
+/* ===== עיצוב אחיד: הסגנון של הכפר הדיגיטלי ===== */
+:root{
+  --paper:#FBFCF7; --paper-2:#F0F5E8; --card:#FFFFFF;
+  --sage:#9CCB5B; --sage-soft:#E3F0DC; --olive:#3E8E41; --olive-dark:#2E5A34;
+  --ink:#1F3A24; --muted:#56685A; --clay:#E8862A;
+  --line:rgba(31,58,36,.16);
+  --display:'Secular One','Rubik','Arial Hebrew',sans-serif;
+  --body:'Rubik','Arial Hebrew',Arial,sans-serif;
+}
+h1,h2,h3,.kb-title,.contact-main,.lc-title,.person-name,.d-date{font-weight:400!important}
+h1{color:var(--olive)}
+.masthead{border-bottom:1.5px dashed var(--line)}
+.brand img{width:56px;height:56px}
+.brand-name{font-family:var(--display);font-weight:400;font-size:1.45rem;color:var(--olive)}
+.tab[aria-selected="true"]{color:#fff;background:var(--olive);border-radius:999px}
+.tab[aria-selected="true"]::after{display:none}
+.tab{padding:6px 14px;margin:6px 2px 10px;border-radius:999px}
+.tab:hover{background:var(--sage-soft)}
+.tab-kfar{background:#F29B38;color:#2A1A06}
+.tab-kfar:hover{background:#3E8E41;color:#fff}
+.button{border-radius:14px;border:2px solid var(--olive-dark)}
+.button.primary{background:#F29B38;border-color:#F29B38;color:#2A1A06;box-shadow:none}
+.button.primary:hover{background:var(--olive);border-color:var(--olive);color:#fff}
+.link-card,.date-card,.howto,.contact,.block,.m-card,.course-card{border-radius:18px}
+.site-footer{border-top:1.5px dashed var(--line);background:var(--paper-2)}
+.brand img{border-radius:12px}.intro-logo{border-radius:24px;box-shadow:0 4px 16px rgba(0,0,0,.10)}
