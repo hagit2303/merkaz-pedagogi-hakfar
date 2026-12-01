@@ -450,3 +450,7 @@ h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-wei
 .deck-btn:hover{background:#3E8E41;color:#fff!important}
 .date-card .d-deck{align-self:flex-start;margin-top:4px;background:#F29B38;color:#1F2A12;font-weight:800;font-size:.85rem;padding:3px 10px;border-radius:999px;text-decoration:none;box-shadow:0 2px 0 #c97a22}
 .date-card .d-deck:hover{background:#3E8E41;color:#fff}
+.recap{margin:.4rem 0 .6rem;background:#F3F8EC;border:1.5px solid #9CCB5B;border-radius:14px;padding:.4rem .9rem}
+.recap summary{cursor:pointer;font-weight:800;color:#2E5A34;padding:.2rem 0}
+.recap ul{margin:.4rem 0;padding-inline-start:1.1rem}
+.recap li{margin-bottom:.45rem;line-height:1.5}
