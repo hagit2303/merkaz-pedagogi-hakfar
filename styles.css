@@ -405,3 +405,4 @@ h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-wei
 @media (max-width:860px){.news-grid{grid-template-columns:1fr}}
 .tab.tab-kfar{border:none!important;color:#3E8E41!important;font-weight:600}
 #home .news,#home .site-guide{max-width:none;width:100%}
+#home .team-top{max-width:none;width:100%}
