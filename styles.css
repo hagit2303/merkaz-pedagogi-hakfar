@@ -448,3 +448,5 @@ h1,.kb-title{font-family:'Playpen Sans Hebrew',var(--display)!important;font-wei
 .m-label{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
 .deck-btn{display:inline-flex;align-items:center;gap:.3rem;background:#F29B38;color:#1F2A12!important;font-weight:800;font-size:.9rem;padding:.3rem .85rem;border-radius:999px;text-decoration:none;box-shadow:0 2px 0 #c97a22}
 .deck-btn:hover{background:#3E8E41;color:#fff!important}
+.date-card .d-deck{align-self:flex-start;margin-top:4px;background:#F29B38;color:#1F2A12;font-weight:800;font-size:.85rem;padding:3px 10px;border-radius:999px;text-decoration:none;box-shadow:0 2px 0 #c97a22}
+.date-card .d-deck:hover{background:#3E8E41;color:#fff}
