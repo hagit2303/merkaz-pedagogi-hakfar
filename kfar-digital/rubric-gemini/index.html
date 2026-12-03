@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מחוון עם Gemini</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Secular+One&family=Playpen+Sans+Hebrew:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBFCF7;--paper-2:#F0F5E8;--card:#fff;--ink:#1F3A24;--muted:#56685A;--line:#2E5A34;--leaf:#3E8E41;--leaf-soft:#E3F0DC;--sun:#F29B38;--sun-soft:#FDEBD5;--rule:rgba(31,58,36,.16)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Rubik,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 16px 60px}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{border:2px solid var(--line);border-radius:30px;padding:6px 16px;color:var(--ink);text-decoration:none;font-weight:500;background:var(--card)}
+h1{font:700 44px/1.15 'Playpen Sans Hebrew',Rubik;margin:8px 0 4px;color:var(--leaf)}
+.lead{font-size:20px;color:var(--muted);margin:0 0 20px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}.chips span{background:var(--leaf-soft);border-radius:20px;padding:4px 14px;font-weight:500}
+.video{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:12px;margin-bottom:30px}
+.video video{width:100%;border-radius:14px;display:block}
+.step{background:var(--card);border:2px solid var(--rule);border-radius:22px;padding:20px 22px;margin:18px 0;display:grid;grid-template-columns:56px 1fr;gap:6px 16px;break-inside:avoid}
+.num{grid-row:span 2;width:52px;height:52px;border-radius:50%;background:var(--leaf);color:#fff;font:400 26px 'Secular One';display:flex;align-items:center;justify-content:center}
+.step h2{font:400 25px 'Secular One',Rubik;margin:6px 0 0}
+.step p{margin:4px 0}.step img{grid-column:1/-1;width:100%;border-radius:14px;border:1px solid var(--rule);margin-top:10px}
+.ex{grid-column:2;background:var(--paper-2);border-right:5px solid var(--leaf);border-radius:10px;padding:10px 14px;margin-top:8px;font-size:16px}
+.bonus{background:var(--sun-soft);border-color:var(--sun)}.bonus .num{background:var(--sun);color:#2A1A06}
+h3{font:400 28px 'Secular One';margin:34px 0 10px}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tips div{background:var(--card);border:2px solid var(--rule);border-radius:18px;padding:16px;text-align:center;font-weight:500}
+.tips b{display:block;font-size:34px}
+.challenge{background:var(--leaf);color:#fff;border-radius:22px;padding:22px;text-align:center;margin-top:28px}
+.challenge strong{font:700 30px 'Playpen Sans Hebrew'}
+.know{border:2px dashed var(--line);border-radius:18px;padding:14px 20px;margin-top:28px}.know ul{margin:6px 0;padding-right:20px}
+.credit{text-align:center;color:var(--muted);margin-top:30px;font-size:15px}
+a{color:var(--leaf)}
+.ex-box{background:var(--card);border:2px solid var(--leaf);border-radius:22px;padding:20px 22px;margin:18px 0}
+.ex-box h4{font:400 21px 'Secular One';margin:14px 0 6px;color:var(--leaf)}
+.ex-box blockquote{margin:6px 0;background:var(--paper-2);border-right:5px solid var(--leaf);border-radius:10px;padding:10px 14px}
+.ex-box ol{margin:6px 0;padding-right:22px}
+.ex-box table{border-collapse:collapse;width:100%;margin-top:6px}.ex-box td,.ex-box th{border:1px solid var(--rule);padding:8px;text-align:center}.ex-box th{background:var(--leaf-soft)}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:10px}.pics img{width:100%;border-radius:12px;border:1px solid var(--rule)}
+.soon{grid-column:1/-1;border:2px dashed var(--sun);border-radius:14px;padding:18px;text-align:center;color:var(--muted);background:var(--sun-soft);margin-top:10px}
+.check .num{background:#2E5A34}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:0 0 26px}
+.paths a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 18px}
+.paths a b{display:block;font:400 22px 'Secular One';color:var(--leaf)}
+.try{background:#E8F0FE;border:2px dashed #1A73E8;border-radius:18px;padding:14px 20px;margin:18px 0;font-weight:500}
+.prompts{display:grid;gap:14px}.pr{background:var(--card);border:2px solid var(--rule);border-radius:18px;padding:14px 18px}
+.pr h4{margin:0 0 6px;font:400 21px 'Secular One';color:var(--leaf)}.pr .f{font-size:14px;color:var(--muted);margin-top:8px}
+.pr pre{white-space:pre-wrap;font:16px/1.6 Rubik;background:var(--paper-2);border-radius:10px;padding:10px 12px;margin:4px 0}
+.copy{border:0;background:var(--leaf);color:#fff;border-radius:20px;padding:4px 14px;font:500 14px Rubik;cursor:pointer}
+.mission{background:var(--sun-soft);border:2px solid var(--sun);border-radius:22px;padding:20px 22px;margin-top:28px}
+.mission ol{margin:6px 0;padding-right:22px}
+</style></head><body><div class="wrap">
+<nav class="top"><a href="../">← לבית הכפר</a><a href="https://hagit2303.github.io/merkaz-pedagogi-hakfar/">למרכז הפדגוגי</a></nav>
+
+<h1>מחוון שלם בדקה אחת, עם Gemini</h1>
+<p class="lead">איך בונים מחוון (קריטריון הערכה) בקלאסרום בעזרת Gemini, ואיך בודקים איתו עבודות, בלי לכתוב את אותה הערה 30 פעמים.</p>
+<div class="chips"><span>⏱ דקה אחת</span><span>בחינם, בחשבון בית הספר</span><span>✦ Gemini בקלאסרום</span></div>
+
+<div class="video"><video controls preload="metadata" poster="img/step1.jpg" src="classroom-gemini-rubric.mp4"></video></div>
+
+<div class="paths">
+<a href="#s1"><b>🌱 חדשים בזה?</b>מתחילים משלב 1 ועוברים צעד אחר צעד. 10 דקות ויש לכם מחוון.</a>
+<a href="#s3"><b>🚀 כבר מכירים מחוונים בקלאסרום?</b>דלגו לשלב 3, שם נכנס Gemini, ואחר כך לפרומפטים המוכנים.</a>
+</div>
+<h3>חלק א: בונים את המחוון</h3>
+
+<div class="step" id="s1"><div class="num">1</div><h2>פותחים מטלה חדשה</h2>
+<p>בכיתה בקלאסרום נכנסים ל<b>עבודות כיתה</b>, לוחצים <b>+ יצירה</b> ובוחרים <b>מטלה</b>.</p><img src="img/step1.jpg" alt="עבודות כיתה, יצירה, מטלה"></div>
+
+<div class="step"><div class="num">2</div><h2>לוחצים על "קריטריון הערכה"</h2>
+<p>בעמודה <b>מתן ציון</b> לוחצים על <b>+ קריטריון הערכה</b>. זה השם של המחוון בקלאסרום.</p><img src="img/step2.jpg" alt="כפתור קריטריון הערכה"></div>
+
+<div class="step" id="s3"><div class="num">3</div><h2>בוחרים באפשרות עם הכוכב ✦</h2>
+<p>בוחרים <b>יצירת קריטריון הערכה חדש</b>, זה עם סימן הכוכב. הכוכב אומר: Gemini בונה בשבילכם.</p><img src="img/step3.jpg" alt="יצירת קריטריון הערכה חדש"></div>
+
+<div class="step"><div class="num">4</div><h2>כותבים ל-Gemini על המטלה</h2>
+<p>ממלאים <b>רמת כיתה</b>, <b>מספר רמות ביצוע</b>, כמה משפטים על המטלה, ו<b>אילו ידע ומיומנויות</b> בודקים. לוחצים <b>יצירת קריטריונים</b>.</p><img src="img/step4.jpg" alt="תיאור המטלה ל-Gemini"></div>
+
+<div class="step"><div class="num">5</div><h2>Gemini מציע קריטריונים בעברית</h2>
+<p>עוברים על ההצעה: אפשר <b>לערוך</b>, <b>למחוק</b>, <b>להוסיף</b>, או ללחוץ <b>יצירה מחדש</b>. כשמרוצים, לוחצים <b>יצירת קריטריון הערכה</b>.</p><img src="img/step5.jpg" alt="קריטריונים ש-Gemini הציע"></div>
+
+<div class="step"><div class="num">6</div><h2>קובעים ניקוד שמסתכם ל-100</h2>
+<p>מפעילים <b>שימוש בניקוד</b> וקובעים נקודות לכל רמה. כשהסכום הוא 100, הציון יוצא ישר באחוזים. <b>תמיד קוראים את התיאורים</b> לפני ששומרים: Gemini רק מציע, ואתם המומחים.</p><img src="img/step6.jpg" alt="ניקוד לכל רמת ביצוע"></div>
+
+<h3>דוגמה אמיתית: המחוון שבניתי למטלת הערפדים 🧛</h3>
+<div class="ex-box">
+<p>כיתה י׳, ביולוגיה. התלמידים קוראים טקסט על המחלה פורפיריה ו"אגדות הערפדים", ובודקים אם יש קשר ביניהם.</p>
+<h4>מה כתבתי ל-Gemini</h4>
+<p><b>רמת כיתה:</b> 10 · <b>רמות ביצוע:</b> 3</p>
+<p><b>הוראות המטלה (חלק מהטקסט):</b></p>
+<blockquote>...לייצר "הם". מסמנים בטקסט רמות ארגון (מולקולרית, תאית, אורגניזם) ומסדרים תא דם אדום, המוגלובין ו-HEME מהגדול לקטן. עונים על הגורם הראשוני לפורפיריה (מוטציה באנזים במסלול ייצור ה"הם"), על התסמינים ועל הקשר ביניהם, משווים טענות מסרטון, משווים את הניבוי למה שלמדו, ומחליטים בעזרת טענות מהטקסט אם פורפיריה מסבירה את אגדות הערפדים.</blockquote>
+<p><b>הידע והמיומנויות שבודקים:</b></p>
+<blockquote>רמות ארגון ביולוגיות, הקשר בין גן, אנזים ותסמין, הסקת מסקנות מטקסט מדעי, חשיבה ביקורתית והבחנה בין מיתוס למדע.</blockquote>
+<div class="pics"><img src="img/ex-prompt.jpg" alt="ההוראות שנכתבו ל-Gemini"><img src="img/ex-criteria.jpg" alt="הקריטריונים ש-Gemini הציע"></div>
+<h4>מה Gemini הציע (5 קריטריונים)</h4>
+<ol>
+<li>ניבוי מבוסס ידע והשוואתו לממצאים</li>
+<li>זיהוי וארגון רמות ארגון ביולוגיות</li>
+<li>הסברת הקשר הסיבתי בין מוטציה גנטית, אנזים ותסמינים</li>
+<li>השוואה ומיזוג מידע מטקסט ומסרטון</li>
+<li>הערכה ביקורתית של הקשר בין פורפיריה לאגדות ערפדים</li>
+</ol>
+<h4>הניקוד שקבעתי לקריטריון הראשון (20 נקודות)</h4>
+<table><tr><th>עמידה במצופה</th><th>קרוב למצופה</th><th>מתחת למצופה</th></tr><tr><td>20</td><td>15</td><td>10</td></tr></table>
+<p style="margin-top:10px">Gemini כתב גם תיאור לכל רמה, למשל: "התלמיד/ה ניבא/ה באופן הגיוני ומבוסס את ההשלכות של חוסר ביצירת קבוצת ה'הם'...". את התיאורים קראתי ותיקנתי לפני השמירה.</p>
+</div>
+
+<h3>פרומפטים מוכנים להעתקה, לפי מקצוע</h3>
+<p>מעתיקים לשני השדות בחלון של Gemini (שלב 4), ומתאימים למטלה שלכם. ככל שהתיאור מדויק יותר, המחוון טוב יותר.</p>
+<div class="prompts"><div class="pr"><h4>🧬 ביולוגיה / מדעים</h4><b>הוראות המטלה:</b><pre>כיתה ט׳. התלמידים מתכננים ניסוי שבודק את השפעת הטמפרטורה על פעילות אנזים: מנסחים שאלת חקר והשערה, מזהים משתנה תלוי ובלתי תלוי, מציגים תוצאות בגרף ומסיקים מסקנה.</pre><b>ידע ומיומנויות:</b><pre>ניסוח שאלת חקר והשערה, זיהוי משתנים, הצגת נתונים בגרף, הסקת מסקנות מבוססות נתונים.</pre><button class="copy" onclick="cp(this)">העתקה</button><div class="f">מחליפים את הפרטים במטלה שלכם. לאנגלית אפשר לכתוב ל-Gemini באנגלית.</div></div><div class="pr"><h4>📖 ספרות / לשון</h4><b>הוראות המטלה:</b><pre>כיתה י׳. התלמידים כותבים חיבור טיעון בנושא שעות מסך של בני נוער: טענה ברורה, שני נימוקים עם דוגמאות, התייחסות לטענת נגד וסיכום.</pre><b>ידע ומיומנויות:</b><pre>מבנה טיעון, ביסוס נימוקים בדוגמאות, התמודדות עם טענת נגד, לכידות ורצף, לשון תקינה.</pre><button class="copy" onclick="cp(this)">העתקה</button><div class="f">מחליפים את הפרטים במטלה שלכם. לאנגלית אפשר לכתוב ל-Gemini באנגלית.</div></div><div class="pr"><h4>🏛️ היסטוריה / אזרחות</h4><b>הוראות המטלה:</b><pre>כיתה יא׳. התלמידים מנתחים שני מקורות ראשוניים על אירוע היסטורי, משווים בין נקודות המבט ומסבירים מה כל מקור מלמד ומה חסר בו.</pre><b>ידע ומיומנויות:</b><pre>ניתוח מקור ראשוני, השוואה בין נקודות מבט, הקשר היסטורי, ביסוס טענה על ראיות מהמקור.</pre><button class="copy" onclick="cp(this)">העתקה</button><div class="f">מחליפים את הפרטים במטלה שלכם. לאנגלית אפשר לכתוב ל-Gemini באנגלית.</div></div><div class="pr"><h4>➗ מתמטיקה</h4><b>הוראות המטלה:</b><pre>כיתה ח׳. התלמידים פותרים בעיה מילולית בנושא אחוזים, מציגים את דרך הפתרון, בודקים את התשובה ומסבירים במילים למה הדרך נכונה.</pre><b>ידע ומיומנויות:</b><pre>בחירת אסטרטגיית פתרון, דיוק בחישוב, הצגת דרך מסודרת, בדיקת סבירות, הסבר מתמטי במילים.</pre><button class="copy" onclick="cp(this)">העתקה</button><div class="f">מחליפים את הפרטים במטלה שלכם. לאנגלית אפשר לכתוב ל-Gemini באנגלית.</div></div><div class="pr"><h4>🌍 אנגלית</h4><b>הוראות המטלה:</b><pre dir="ltr" style="text-align:left">Grade 10. Students write a short email (120 words) to a pen pal about a school trip: greeting, three details about the trip, a question to the friend and a closing.</pre><b>ידע ומיומנויות:</b><pre dir="ltr" style="text-align:left">Task completion, organization, vocabulary range, grammar accuracy, appropriate register.</pre><button class="copy" onclick="cp(this)">העתקה</button><div class="f">מחליפים את הפרטים במטלה שלכם. לאנגלית אפשר לכתוב ל-Gemini באנגלית.</div></div></div>
+
+<h3>חלק ב: בודקים עם המחוון</h3>
+
+<div class="step check"><div class="num">1</div><h2>פותחים את העבודה בכלי מתן הציונים</h2>
+<p>בעבודות כיתה פותחים את המטלה, לוחצים על עבודה של תלמיד. העבודה נפתחת משמאל, והמחוון ומרכז התגובות מימין.</p></div>
+
+<div class="step check"><div class="num">2</div><h2>בוחרים רמה בכל קריטריון</h2>
+<p>לכל קריטריון לוחצים על הרמה שמתאימה לעבודה. הניקוד מצטבר לבד, והציון הסופי מתמלא אוטומטית.</p>
+<div class="soon">📸 כאן ייכנס צילום מסך של בחירת הרמות במחוון בזמן בדיקה</div></div>
+
+<div class="step bonus"><div class="num">★</div><h2>מרכז התגובות למורה</h2>
+<p>הערה שחוזרת על עצמה שומרים פעם אחת ב<b>מרכז התגובות</b>, ומדביקים אותה בכל עבודה בלחיצה. בלי להקליד שוב.</p><img src="img/bonus.jpg" alt="מרכז התגובות למורה"></div>
+
+<div class="step check"><div class="num">3</div><h2>מחזירים לתלמידים</h2>
+<p>לוחצים <b>החזרה</b>. התלמיד רואה את הציון, את הרמה שקיבל בכל קריטריון ואת ההערות. אפשר לסמן כמה עבודות ולהחזיר לכולם יחד.</p>
+<div class="soon">📸 כאן ייכנס צילום מסך של המחוון כפי שהתלמיד רואה אותו</div></div>
+
+<h3>3 טיפים שחוסכים זמן בבדיקה</h3>
+<div class="tips"><div><b>🔍</b>בודקים לפי שאלה, לא לפי תלמיד</div><div><b>📤</b>מחזירים לכולם בבת אחת</div><div><b>♻️</b>משתמשים שוב במחוון במטלה הבאה</div></div>
+
+<div class="mission"><b style="font:400 24px 'Secular One'">🎯 משימת המשך</b><ol>
+<li>בחרו מטלה אחת שאתם נותנים השבוע.</li>
+<li>בנו לה מחוון עם Gemini וקבעו ניקוד שמסתכם ל-100.</li>
+<li>בדקו איתו לפחות 5 עבודות.</li>
+<li>שלחו לחגית צילום מסך של המחוון, ומשפט אחד: כמה זמן חסכתם?</li>
+</ol></div>
+
+<div class="challenge"><strong>האתגר שלכם</strong><br>מחוון אחד במטלה הבאה. ספרו לי כמה זמן חסכתם!</div>
+
+<div class="know"><b>טוב לדעת</b><ul>
+<li>עובד בחשבון בית הספר (Google Workspace for Education), גם בגרסה ללא עלות.</li>
+<li>Gemini בקלאסרום פתוח למשתמשים מגיל 18 ומעלה, כלומר למורים.</li>
+<li>לא רואים את הכוכב? פנו לצוות התקשוב, ייתכן שצריך להפעיל את Gemini בהגדרות בית הספר.</li>
+<li>מקורות: <a href="https://workspaceupdates.googleblog.com/2026/08/streamlining-rubric-generation-in-Google-Classroom-with-Gemini.html">Google Workspace Updates, אוגוסט 2026</a> · <a href="https://support.google.com/edu/classroom/answer/15410566">עזרה של Google: Gemini בקלאסרום</a></li>
+</ul></div>
+
+<p class="credit">חגית · הכפר הירוק</p>
+</div>
+<script>function cp(b){const t=[...b.parentElement.querySelectorAll('pre')].map(p=>p.innerText).join('\n\n');navigator.clipboard&&navigator.clipboard.writeText(t).then(()=>{b.textContent='הועתק ✓';setTimeout(()=>b.textContent='העתקה',1500)})}</script>
+</body></html>
