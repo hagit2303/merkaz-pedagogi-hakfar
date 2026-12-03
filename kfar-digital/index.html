@@ -864,7 +864,7 @@ function show(){
   window.scrollTo(0,0);
 }
 addEventListener('hashchange', show); show();
-document.addEventListener('click',e=>{const a=e.target.closest('a[data-scroll]');if(!a)return;const id=a.dataset.scroll;setTimeout(()=>{const el=document.getElementById(id);if(el)window.scrollTo({top:el.getBoundingClientRect().top+scrollY-190,behavior:'smooth'})},80)});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-scroll]');if(!a)return;const id=a.dataset.scroll;setTimeout(()=>{const el=document.getElementById(id);if(el)window.scrollTo({top:el.getBoundingClientRect().top+scrollY-250,behavior:'smooth'})},80)});
 </script>
 
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
