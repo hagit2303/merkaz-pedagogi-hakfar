@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מחוון עם Gemini</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Secular+One&family=Playpen+Sans+Hebrew:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBFCF7;--paper-2:#F0F5E8;--card:#fff;--ink:#1F3A24;--muted:#56685A;--line:#2E5A34;--leaf:#3E8E41;--leaf-soft:#E3F0DC;--sun:#F29B38;--sun-soft:#FDEBD5;--rule:rgba(31,58,36,.16)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Rubik,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 16px 60px}
+.top{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.top a{border:2px solid var(--line);border-radius:30px;padding:6px 16px;color:var(--ink);text-decoration:none;font-weight:500;background:var(--card)}
+h1{font:700 44px/1.15 'Playpen Sans Hebrew',Rubik;margin:8px 0 4px;color:var(--leaf)}
+.lead{font-size:20px;color:var(--muted);margin:0 0 20px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}.chips span{background:var(--leaf-soft);border-radius:20px;padding:4px 14px;font-weight:500}
+.video{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:12px;margin-bottom:30px}
+.video video{width:100%;border-radius:14px;display:block}
+.step{background:var(--card);border:2px solid var(--rule);border-radius:22px;padding:20px 22px;margin:18px 0;display:grid;grid-template-columns:56px 1fr;gap:6px 16px;break-inside:avoid}
+.num{grid-row:span 2;width:52px;height:52px;border-radius:50%;background:var(--leaf);color:#fff;font:400 26px 'Secular One';display:flex;align-items:center;justify-content:center}
+.step h2{font:400 25px 'Secular One',Rubik;margin:6px 0 0}
+.step p{margin:4px 0}.step img{grid-column:1/-1;width:100%;border-radius:14px;border:1px solid var(--rule);margin-top:10px}
+.ex{grid-column:2;background:var(--paper-2);border-right:5px solid var(--leaf);border-radius:10px;padding:10px 14px;margin-top:8px;font-size:16px}
+.bonus{background:var(--sun-soft);border-color:var(--sun)}.bonus .num{background:var(--sun);color:#2A1A06}
+h3{font:400 28px 'Secular One';margin:34px 0 10px}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tips div{background:var(--card);border:2px solid var(--rule);border-radius:18px;padding:16px;text-align:center;font-weight:500}
+.tips b{display:block;font-size:34px}
+.challenge{background:var(--leaf);color:#fff;border-radius:22px;padding:22px;text-align:center;margin-top:28px}
+.challenge strong{font:700 30px 'Playpen Sans Hebrew'}
+.know{border:2px dashed var(--line);border-radius:18px;padding:14px 20px;margin-top:28px}.know ul{margin:6px 0;padding-right:20px}
+.credit{text-align:center;color:var(--muted);margin-top:30px;font-size:15px}
+a{color:var(--leaf)}
+@media print{.top,.video{display:none}body{font-size:14px}.step{padding:12px 16px}}
+</style></head><body><div class="wrap">
+<nav class="top"><a href="../">🌳 לבית הכפר הדיגיטלי</a><a href="../../">🏛️ למרכז הפדגוגי</a></nav>
+
+<h1>מחוון שלם בדקה אחת, עם Gemini</h1>
+<p class="lead">איך בונים מחוון (קריטריון הערכה) בקלאסרום בעזרת Gemini, ובודקים 30 עבודות בלי לכתוב את אותה הערה 30 פעמים.</p>
+<div class="chips"><span>⏱ דקה אחת</span><span>בחינם, בחשבון בית הספר</span><span>✦ Gemini בקלאסרום</span></div>
+
+<div class="video"><video controls preload="metadata" poster="img/step1.jpg" src="classroom-gemini-rubric.mp4"></video></div>
+
+<div class="step"><div class="num">1</div><h2>פותחים מטלה חדשה</h2>
+<p>בכיתה בקלאסרום נכנסים ל<b>עבודות כיתה</b>, לוחצים <b>יצירה</b> ובוחרים <b>מטלה</b>.</p><img src="img/step1.jpg" alt="עבודות כיתה, יצירה, מטלה"></div>
+
+<div class="step"><div class="num">2</div><h2>מוסיפים קריטריון הערכה</h2>
+<p>בעמודה <b>מתן ציון</b> לוחצים על <b>קריטריון הערכה</b>. כך נקרא המחוון בקלאסרום בעברית.</p><img src="img/step2.jpg" alt="כפתור קריטריון הערכה"></div>
+
+<div class="step"><div class="num">3</div><h2>בוחרים באפשרות עם הכוכב ✦</h2>
+<p>בוחרים <b>יצירת קריטריון הערכה חדש</b> עם סימן הכוכב. הכוכב אומר: Gemini יעזור.</p><img src="img/step3.jpg" alt="האפשרות עם הכוכב"></div>
+
+<div class="step"><div class="num">4</div><h2>מתארים את המטלה בכמה משפטים</h2>
+<p>כותבים מה המטלה ואילו מיומנויות בודקים. ככל שהתיאור ברור יותר, המחוון מדויק יותר.</p>
+<div class="ex"><b>דוגמה:</b> עבודת חקר בביולוגיה לכיתה י׳: ניסוי בפעילות אנזים. מיומנויות: ניסוח שאלת חקר, השערה מנומקת, הצגת תוצאות בגרף, מסקנה.</div>
+<img src="img/step4.jpg" alt="תיאור המטלה ל-Gemini"></div>
+
+<div class="step"><div class="num">5</div><h2>עוברים על ההצעה ומתאימים</h2>
+<p>Gemini מציע קריטריונים ורמות ביצוע בעברית. אפשר <b>לערוך</b>, <b>למחוק</b> או <b>להוסיף</b> קריטריון.</p><img src="img/step5.jpg" alt="קריטריונים ש-Gemini הציע"></div>
+
+<div class="step"><div class="num">6</div><h2>קובעים ניקוד שמסתכם ל-100</h2>
+<p>כך הציון יוצא ישר באחוזים. <b>ותמיד קוראים את התיאורים</b> לפני ששומרים: אתם המומחים, Gemini רק מציע.</p><img src="img/step6.jpg" alt="ניקוד שמסתכם ל-100"></div>
+
+<div class="step bonus"><div class="num">★</div><h2>בונוס: תגובות שמורות</h2>
+<p>בזמן הבדיקה שומרים הערה שחוזרת על עצמה פעם אחת, ומשתמשים בה שוב ושוב בכל העבודות.</p><img src="img/bonus.jpg" alt="תגובות שמורות"></div>
+
+<h3>3 טיפים שחוסכים זמן בבדיקה</h3>
+<div class="tips"><div><b>🔍</b>בודקים לפי שאלה, לא לפי תלמיד</div><div><b>📤</b>מחזירים לכולם בבת אחת</div><div><b>♻️</b>משתמשים שוב במחוון במטלה הבאה</div></div>
+
+<div class="challenge"><strong>האתגר שלכם</strong><br>מחוון אחד במטלה הבאה. ספרו לנו כמה זמן חסכתם!</div>
+
+<div class="know"><b>טוב לדעת</b><ul>
+<li>עובד בחשבון בית הספר (Google Workspace for Education), גם בגרסה ללא עלות.</li>
+<li>Gemini בקלאסרום פתוח למשתמשים מגיל 18 ומעלה, כלומר למורים.</li>
+<li>לא רואים את הכוכב? פנו לצוות התקשוב, ייתכן שצריך להפעיל את Gemini בהגדרות בית הספר.</li>
+<li>מקורות: <a href="https://workspaceupdates.googleblog.com/2026/08/streamlining-rubric-generation-in-Google-Classroom-with-Gemini.html">Google Workspace Updates, אוגוסט 2026</a> · <a href="https://support.google.com/edu/classroom/answer/15410566">עזרה של Google: Gemini בקלאסרום</a></li>
+</ul></div>
+
+<p class="credit">צוות התקשוב והחדשנות · הכפר הירוק</p>
+</div></body></html>
